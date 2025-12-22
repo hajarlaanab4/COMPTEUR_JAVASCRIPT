@@ -1,0 +1,30 @@
+body {
+    /* Le chemin vers votre image */
+    background-image: url("OIP (8).jpeg");
+    
+    /* Pour que l'image couvre tout l'écran sans se répéter */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed; /* L'image reste fixe quand on scrolle */
+    
+    /* Optionnel : pour que le texte soit lisible par-dessus */
+    color: rgb(9, 2, 2); 
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+button{
+    background-color: #4CAF50;
+}
+button:hover {
+    background-color: #171a18; 
+}
+#increment-btn{
+    color: darkred;
+}
